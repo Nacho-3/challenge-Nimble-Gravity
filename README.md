@@ -1,0 +1,1 @@
+Mini aplicación en React para el challenge de Nimble Gravity. Incluye manejo de estados, consumo de API REST y resolución de errores de validación (applicationId).
